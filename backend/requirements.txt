@@ -1,0 +1,6 @@
+flask
+flask-cors
+pyhive
+pandas
+thrift
+thrift-sasl
